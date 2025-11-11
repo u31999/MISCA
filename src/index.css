@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* MISCA-FLINT Luxurious Color Palette */
+    --background: 39 33% 95%; /* Soft Beige #F4ECE6 */
+    --foreground: 0 0% 12%; /* Dark Charcoal #1E1E1E */
+
+    --card: 39 33% 95%;
+    --card-foreground: 0 0% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 12%;
+
+    --primary: 36 23% 50%; /* Muted Gold #9C8364 */
+    --primary-foreground: 39 33% 95%;
+
+    --secondary: 39 33% 95%;
+    --secondary-foreground: 0 0% 12%;
+
+    --muted: 36 23% 70%;
+    --muted-foreground: 0 0% 45%;
+
+    --accent: 36 23% 50%; /* Muted Gold */
+    --accent-foreground: 39 33% 95%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 39 33% 95%;
+
+    --border: 36 23% 80%;
+    --input: 36 23% 85%;
+    --ring: 36 23% 50%;
+
+    /* Custom MISCA-FLINT tokens */
+    --footer-bg: 30 15% 26%; /* Elegant Brown-Grey #4A3F35 */
+    --gold-accent: 36 23% 50%; /* Muted Gold #9C8364 */
+    --beige-bg: 39 33% 95%; /* Soft Beige #F4ECE6 */
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(var(--beige-bg)), hsl(36 23% 90%));
+    --gradient-gold: linear-gradient(135deg, hsl(var(--gold-accent)), hsl(36 30% 60%));
+    
+    /* Shadows */
+    --shadow-elegant: 0 10px 30px -10px hsl(var(--gold-accent) / 0.2);
+    --shadow-soft: 0 4px 20px -4px hsl(30 15% 26% / 0.1);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
