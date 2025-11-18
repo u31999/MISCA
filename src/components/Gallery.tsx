@@ -1,6 +1,6 @@
-import gallery1 from "@/assets/gallery-1.jpg";
-import gallery2 from "@/assets/gallery-2.jpg";
-import gallery3 from "@/assets/gallery-3.jpg";
+import gallery1 from "@/assets/item-1.jpg";
+import gallery2 from "@/assets/item-2.jpg";
+import gallery3 from "@/assets/item-3.jpg";
 
 const Gallery = () => {
   const galleryImages = [

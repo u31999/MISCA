@@ -1,8 +1,8 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Calendar, Clock, MapPin } from "lucide-react";
-import eventCultural from "@/assets/event-cultural.jpg";
-import eventWorkshop from "@/assets/event-workshop.jpg";
-import eventOutreach from "@/assets/event-outreach.jpg";
+import eventCultural from "@/assets/item-4.jpg";
+import eventWorkshop from "@/assets/item-5.jpg";
+import eventOutreach from "@/assets/item-6.jpg";
 
 const Events = () => {
   const upcomingEvents = [
